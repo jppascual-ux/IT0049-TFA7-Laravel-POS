@@ -8,7 +8,7 @@
 | **Student** | Jose Luis P. Pascual |
 | **Section** | TX33 |
 | **Professor** | Mar Eli Sagsagat |
-| **Live demo** | https://your-tfa7-subdomain.infinityfreeapp.com |
+| **Live demo** | https://jolo-pos-tfa7.infinityfreeapp.com |
 | **Repository** | https://github.com/jppascual-ux/IT0049-TFA7-Laravel-POS |
 
 The point-of-sale app in **Laravel 13**, continuing from TFA6. TFA7 adds:
